@@ -1,0 +1,6 @@
+{
+  "name": "Atelier El Harem — ورشة الحريم للطرز الإلكتروني والخياطة",
+  "description": "ورشة الحريم للطرز الإلكتروني والخياطة بالأربعطاش، بومرداس — Atelier de broderie électronique et de couture sur mesure à Larbatache, Boumerdès.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

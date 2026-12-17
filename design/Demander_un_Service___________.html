@@ -1,0 +1,345 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>طلب خدمة | Demander un Service — ورشة الحريم</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="abc576da4b2645ac===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold-accent': '#B8924A',
+        'ivory-tint': '#FAF6F0',
+        'charcoal-ink': '#231F20',
+        'primary': '#4E051A',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#6B1D2F',
+        'on-primary-container': '#FFECED',
+        'secondary': '#795916',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FFEED7',
+        'on-secondary-container': '#412D00',
+        'tertiary': '#002C16',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#004425',
+        'on-tertiary-container': '#F5FFF4',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'background': '#FDF9F3',
+        'on-background': '#1C1C18',
+        'surface': '#FDF9F3',
+        'surface-dim': '#DDDAD4',
+        'surface-bright': '#FDF9F3',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F7F3ED',
+        'surface-container': '#F1EDE7',
+        'surface-container-high': '#EBE8E2',
+        'surface-container-highest': '#E6E2DC',
+        'on-surface': '#1C1C18',
+        'surface-variant': '#F7DCDE',
+        'on-surface-variant': '#544244',
+        'outline': '#877274',
+        'outline-variant': '#DAC0C2',
+        'inverse-surface': '#31302D',
+        'inverse-on-surface': '#F4F0EA',
+        'inverse-primary': '#FFB2BC',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Baskervville"', 'sans-serif'],
+        'headline': ['"Baskervville"', 'sans-serif'],
+        'title': ['"Cairo"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '60px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-sm': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '700' }],
+        'body-lg': ['17px', { lineHeight: '27px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    html[dir="rtl"] body { font-family: "Cairo", "Lato", sans-serif; }
+    html[dir="rtl"] .font-headline, html[dir="rtl"] .font-display { font-family: "Cairo", "Baskervville", serif; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 sm:py-4 flex flex-wrap items-center justify-between gap-3 sm:gap-6">
+        <a href="../homepage-desktop/HomepageDesktop.html" class="flex flex-col items-start gap-0.5 shrink-0">
+          <span class="font-title text-title-lg text-primary font-bold tracking-tight" data-ar="ورشة الحريم" data-fr="ATELIER EL HAREM">ورشة الحريم</span>
+          <span class="font-label text-label-md text-secondary" data-ar="للطرز الإلكتروني والخياطة" data-fr="Broderie Électronique &amp; Couture">للطرز الإلكتروني والخياطة</span>
+        </a>
+
+        <nav class="hidden lg:flex items-center gap-6" aria-label="Main Navigation">
+          <a href="../homepage-desktop/HomepageDesktop.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-ar="الرئيسية" data-fr="Accueil">الرئيسية</a>
+          <a href="../services/Services.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-ar="خدماتنا" data-fr="Nos Services">خدماتنا</a>
+          <a href="../portfolio/Portfolio.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-ar="أعمالنا" data-fr="Nos Réalisations">أعمالنا</a>
+          <a href="../about/About.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-ar="من نحن" data-fr="À Propos">من نحن</a>
+          <a href="../contact/Contact.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-ar="اتصل بنا" data-fr="Contact">اتصل بنا</a>
+        </nav>
+
+        <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+          <div class="inline-flex items-center rounded-full border border-outline-variant bg-surface-container-low p-1" role="group" aria-label="Language switcher">
+            <button type="button" id="btn-lang-ar" onclick="setLanguage(&#39;ar&#39;)" class="px-3 py-1 rounded-full font-label text-label-md bg-primary text-on-primary transition-colors duration-state-change">العربية</button>
+            <button type="button" id="btn-lang-fr" onclick="setLanguage(&#39;fr&#39;)" class="px-3 py-1 rounded-full font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">FR</button>
+          </div>
+          <a href="Inquiry.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-sm bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" data-ar="اطلب خدمتنا" data-fr="Demander un service">اطلب خدمتنا</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 py-12 bg-surface">
+      <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+        <!-- Left / Main Form Column -->
+        <div class="lg:col-span-8 bg-surface-container-lowest border border-outline-variant rounded-md p-6 lg:p-10 flex flex-col gap-6">
+          <div class="flex flex-col gap-2 border-b border-outline-variant pb-6">
+            <span class="font-label text-label-md text-secondary uppercase tracking-wider" data-ar="استمارة الاستفسار" data-fr="Demande de renseignement">استمارة الاستفسار</span>
+            <h1 class="font-headline text-headline-lg text-on-surface" data-ar="طلب خدمة من ورشة الحريم" data-fr="Demander un service">طلب خدمة من ورشة الحريم</h1>
+            <p class="font-body text-body-md text-on-surface-variant" data-ar="تُستخدم هذه الاستمارة لإرسال طلب استفسار فقط ولا تُعدّ تأكيداً تلقائياً للطلب." data-fr="Ce formulaire sert uniquement à soumettre une demande de renseignement ; il ne confirme pas automatiquement une commande.">
+              تُستخدم هذه الاستمارة لإرسال طلب استفسار فقط ولا تُعدّ تأكيداً تلقائياً للطلب.
+            </p>
+          </div>
+
+          <form id="inquiry-form" onsubmit="handleInquirySubmit(event)" class="flex flex-col gap-5">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <!-- Full Name -->
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-2">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md" data-ar="الاسم الكامل *" data-fr="Nom complet *">الاسم الكامل *</span>
+                <input type="text" required data-ph-ar="أدخل اسمك الكامل" data-ph-fr="Votre nom et prénom" placeholder="أدخل اسمك الكامل" class="w-full px-4 py-3 rounded-sm bg-surface border border-outline-variant text-on-surface font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none">
+              </label>
+
+              <!-- Phone Number -->
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-2">
+                <span class="font-label text-label-md text-on-surface" data-design-text-token="label-md" data-ar="رقم الهاتف *" data-fr="Numéro de téléphone *">رقم الهاتف *</span>
+                <input type="tel" required inputmode="tel" dir="ltr" placeholder="+213 5XX XX XX XX" class="w-full px-4 py-3 rounded-sm bg-surface border border-outline-variant text-on-surface font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none">
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <!-- Requested Service -->
+              <label class="flex flex-col gap-2">
+                <span class="font-label text-label-md text-on-surface" data-ar="الخدمة المطلوبة *" data-fr="Service demandé *">الخدمة المطلوبة *</span>
+                <select required class="w-full px-4 py-3 rounded-sm bg-surface border border-outline-variant text-on-surface font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none">
+                  <option value="embroidery" data-ar="طرز إلكتروني (Broderie électronique)" data-fr="Broderie électronique">طرز إلكتروني (Broderie électronique)</option>
+                  <option value="sewing" data-ar="خياطة (Couture)" data-fr="Couture">خياطة (Couture)</option>
+                  <option value="other" data-ar="طلب آخر (Autre demande)" data-fr="Autre demande">طلب آخر (Autre demande)</option>
+                </select>
+              </label>
+
+              <!-- Type of Work -->
+              <label class="flex flex-col gap-2">
+                <span class="font-label text-label-md text-on-surface" data-ar="نوع العمل" data-fr="Type de travail">نوع العمل</span>
+                <input type="text" data-ph-ar="مثال: تطريز شعار، تفصيل، تعديل..." data-ph-fr="Ex. motif personnalisé, retouche, finition..." placeholder="مثال: تطريز شعار، تفصيل، تعديل..." class="w-full px-4 py-3 rounded-sm bg-surface border border-outline-variant text-on-surface font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none">
+              </label>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+              <!-- Quantity -->
+              <label class="flex flex-col gap-2">
+                <span class="font-label text-label-md text-on-surface" data-ar="الكمية (إن وُجدت)" data-fr="Quantité (si applicable)">الكمية (إن وُجدت)</span>
+                <input type="number" min="1" data-ph-ar="عدد القطع التقريبي" data-ph-fr="Nombre approximatif de pièces" placeholder="عدد القطع التقريبي" class="w-full px-4 py-3 rounded-sm bg-surface border border-outline-variant text-on-surface font-body text-body-md tabular-nums focus:border-primary focus:ring-1 focus:ring-primary outline-none">
+              </label>
+
+              <!-- Preferred Contact Method -->
+              <label class="flex flex-col gap-2">
+                <span class="font-label text-label-md text-on-surface" data-ar="طريقة التواصل المفضّلة" data-fr="Moyen de contact préféré">طريقة التواصل المفضّلة</span>
+                <select class="w-full px-4 py-3 rounded-sm bg-surface border border-outline-variant text-on-surface font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none">
+                  <option value="whatsapp" data-ar="واتساب (WhatsApp)" data-fr="WhatsApp">واتساب (WhatsApp)</option>
+                  <option value="phone" data-ar="مكالمة هاتفية" data-fr="Appel téléphonique">مكالمة هاتفية</option>
+                </select>
+              </label>
+            </div>
+
+            <!-- Design Description -->
+            <label class="flex flex-col gap-2">
+              <span class="font-label text-label-md text-on-surface" data-ar="وصف التصميم أو الطلب *" data-fr="Description du modèle ou de la demande *">وصف التصميم أو الطلب *</span>
+              <textarea rows="4" required data-ph-ar="اشرح تفاصيل التصميم، الأبعاد أو الألوان المطلوبة..." data-ph-fr="Décrivez votre motif, les couleurs ou les détails souhaités..." placeholder="اشرح تفاصيل التصميم، الأبعاد أو الألوان المطلوبة..." class="w-full px-4 py-3 rounded-sm bg-surface border border-outline-variant text-on-surface font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none"></textarea>
+            </label>
+
+            <!-- Reference Image Upload -->
+            <div class="flex flex-col gap-2">
+              <span class="font-label text-label-md text-on-surface" data-ar="إرفاق صورة مرجعية (اختياري)" data-fr="Image de référence (optionnel)">إرفاق صورة مرجعية (اختياري)</span>
+              <label class="flex flex-col items-center justify-center gap-2 p-6 rounded-sm border border-dashed border-outline-variant bg-surface-container-low cursor-pointer hover:border-primary transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-headline-md text-secondary" aria-hidden="true">upload_file</span>
+                <span id="file-label" class="font-body text-body-sm text-on-surface-variant" data-ar="اختر صورة التصميم المرجعي (JPG, PNG)" data-fr="Sélectionnez une image de référence (JPG, PNG)">اختر صورة التصميم المرجعي (JPG, PNG)</span>
+                <input type="file" accept="image/*" class="sr-only" onchange="updateFileName(this)">
+              </label>
+            </div>
+
+            <!-- Additional Notes -->
+            <label class="flex flex-col gap-2">
+              <span class="font-label text-label-md text-on-surface" data-ar="ملاحظات إضافية" data-fr="Notes complémentaires">ملاحظات إضافية</span>
+              <textarea rows="2" data-ph-ar="أي تفاصيل أو مواعيد مقترحة..." data-ph-fr="Précisions complémentaires ou disponibilités..." placeholder="أي تفاصيل أو مواعيد مقترحة..." class="w-full px-4 py-3 rounded-sm bg-surface border border-outline-variant text-on-surface font-body text-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none"></textarea>
+            </label>
+
+            <div class="pt-2 flex flex-wrap items-center gap-4">
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-sm bg-primary text-on-primary font-label text-label-lg hover:bg-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" data-ar="إرسال الاستفسار" data-fr="Envoyer la demande">إرسال الاستفسار</span>
+              </button>
+            </div>
+          </form>
+
+          <!-- Confirmation Banner (shown on submit) -->
+          <div id="inquiry-success" hidden class="bg-secondary-container border border-secondary rounded-md p-5 flex items-start gap-3">
+            <span class="material-symbols-outlined text-title-lg text-on-secondary-container" aria-hidden="true">check_circle</span>
+            <div class="flex flex-col gap-1">
+              <h2 class="font-title text-title-md text-on-secondary-container" data-ar="تم استلام استفسارك بنجاح" data-fr="Votre demande a bien été enregistrée">تم استلام استفسارك بنجاح</h2>
+              <p class="font-body text-body-sm text-on-secondary-container" data-ar="سيتواصل معك فريق ورشة الحريم عبر وسيلة التواصل التي اخترتها لمراجعة التفاصيل." data-fr="L&#39;équipe de l&#39;Atelier El Harem vous contactera prochainement pour étudier votre projet.">
+                سيتواصل معك فريق ورشة الحريم عبر وسيلة التواصل التي اخترتها لمراجعة التفاصيل.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right / WhatsApp Alternative & Info Sidebar -->
+        <aside class="lg:col-span-4 flex flex-col gap-6">
+          <div class="bg-surface-container-low border border-outline-variant rounded-md p-6 flex flex-col gap-4">
+            <span class="font-label text-label-md text-secondary uppercase tracking-wider" data-ar="تواصل أسرع" data-fr="Contact direct">تواصل أسرع</span>
+            <h2 class="font-title text-title-lg text-on-surface" data-ar="هل تفضّل الإرسال عبر واتساب؟" data-fr="Préférez-vous WhatsApp ?">هل تفضّل الإرسال عبر واتساب؟</h2>
+            <p class="font-body text-body-md text-on-surface-variant" data-ar="يمكنك إرسال صورة التصميم أو تفاصيل طلبك مباشرة عبر واتساب الورشة." data-fr="Vous pouvez envoyer votre visuel de référence et vos questions directement sur notre WhatsApp.">
+              يمكنك إرسال صورة التصميم أو تفاصيل طلبك مباشرة عبر واتساب الورشة.
+            </p>
+            <a href="https://wa.me/213556506062" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-sm bg-tertiary text-on-tertiary font-label text-label-lg hover:bg-tertiary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg" data-ar="تواصل عبر واتساب" data-fr="Contacter sur WhatsApp">تواصل عبر واتساب</span>
+            </a>
+            <a href="tel:+213556506062" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-sm border border-outline-variant bg-surface-container-lowest text-on-surface font-label text-label-lg hover:border-primary transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">call</span>
+              <span dir="ltr" class="tabular-nums">+213 556 50 60 62</span>
+            </a>
+          </div>
+        </aside>
+
+      </div>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-inverse-surface text-inverse-on-surface border-t border-outline-variant">
+      <div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="flex flex-col gap-3">
+          <span class="font-title text-title-lg text-inverse-on-surface font-bold" data-ar="ورشة الحريم للطرز الإلكتروني والخياطة" data-fr="Atelier El Harem">ورشة الحريم للطرز الإلكتروني والخياطة</span>
+          <p class="font-body text-body-sm text-inverse-on-surface opacity-80" data-ar="ورشة متخصصة في الطرز الإلكتروني والخياطة — الأربعطاش، بومرداس." data-fr="Atelier de broderie électronique et de couture — Larbatache, Boumerdès.">ورشة متخصصة في الطرز الإلكتروني والخياطة — الأربعطاش، بومرداس.</p>
+        </div>
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-md text-gold-accent uppercase tracking-wider" data-ar="روابط سريعة" data-fr="Navigation">روابط سريعة</span>
+          <div class="flex flex-wrap gap-x-6 gap-y-2">
+            <a href="../services/Services.html" class="font-body text-body-sm hover:underline" data-ar="خدماتنا" data-fr="Nos Services">خدماتنا</a>
+            <a href="../portfolio/Portfolio.html" class="font-body text-body-sm hover:underline" data-ar="أعمالنا" data-fr="Nos Réalisations">أعمالنا</a>
+            <a href="Inquiry.html" class="font-body text-body-sm hover:underline" data-ar="طلب خدمة" data-fr="Demander un service">طلب خدمة</a>
+            <a href="../about/About.html" class="font-body text-body-sm hover:underline" data-ar="من نحن" data-fr="À Propos">من نحن</a>
+            <a href="../contact/Contact.html" class="font-body text-body-sm hover:underline" data-ar="اتصل بنا" data-fr="Contact">اتصل بنا</a>
+          </div>
+        </div>
+        <div class="flex flex-col gap-2">
+          <span class="font-label text-label-md text-gold-accent uppercase tracking-wider" data-ar="معلومات التواصل" data-fr="Coordonnées">معلومات التواصل</span>
+          <p class="font-body text-body-sm">J9PC+RMM, Rue Zrouk Mahfoudh, Larbatache 35017, Algeria</p>
+          <a href="tel:+213556506062" class="font-body text-body-sm tabular-nums hover:underline" dir="ltr">+213 556 50 60 62</a>
+          <div class="flex items-center gap-4 pt-1">
+            <a href="https://wa.me/213556506062" target="_blank" rel="noopener noreferrer" class="font-label text-label-md text-gold-accent hover:underline">WhatsApp</a>
+            <a href="#facebook" class="font-label text-label-md text-gold-accent hover:underline">Facebook</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    function updateFileName(input) {
+      var label = document.getElementById('file-label');
+      if (input.files && input.files.length > 0) {
+        label.textContent = input.files[0].name;
+      }
+    }
+
+    function handleInquirySubmit(e) {
+      e.preventDefault();
+      document.getElementById('inquiry-success').removeAttribute('hidden');
+      e.target.reset();
+    }
+
+    function setLanguage(lang) {
+      var html = document.documentElement;
+      html.setAttribute('lang', lang);
+      html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+      document.querySelectorAll('[data-ar][data-fr]').forEach(function (el) {
+        el.textContent = el.getAttribute('data-' + lang);
+      });
+      document.querySelectorAll('[data-ph-ar][data-ph-fr]').forEach(function (el) {
+        el.setAttribute('placeholder', el.getAttribute('data-ph-' + lang));
+      });
+      var btnAr = document.getElementById('btn-lang-ar');
+      var btnFr = document.getElementById('btn-lang-fr');
+      if (lang === 'ar') {
+        btnAr.className = 'px-3 py-1 rounded-full font-label text-label-md bg-primary text-on-primary transition-colors duration-state-change';
+        btnFr.className = 'px-3 py-1 rounded-full font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change';
+      } else {
+        btnFr.className = 'px-3 py-1 rounded-full font-label text-label-md bg-primary text-on-primary transition-colors duration-state-change';
+        btnAr.className = 'px-3 py-1 rounded-full font-label text-label-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change';
+      }
+      try { localStorage.setItem('atelier_lang', lang); } catch (e) {}
+    }
+  </script>
+
+
+</body></html>
